@@ -21,13 +21,14 @@
 - Water tank cleaning service
 
 ## Guides
-- [Plumber In DC: A Homeowner’s Hiring Checklist](https://local-business-guides.github.io/plumber-in-dc-washington/plumber-in-dc/): Plumber In DC helps Washington, District of Columbia homeowners prepare for plumbing service with practical hiring questions and a visit checklist.
 - [near me plumber: How to Compare Your Options](https://local-business-guides.github.io/plumber-in-dc-washington/near-me-plumber/): Searching near me plumber in Washington, District of Columbia? Learn how to compare service fit, clarify access, and prepare for an appointment.
+- [Plumber In DC: A Homeowner’s Hiring Checklist](https://local-business-guides.github.io/plumber-in-dc-washington/plumber-in-dc/): Plumber In DC helps Washington, District of Columbia homeowners prepare for plumbing service with practical hiring questions and a visit checklist.
 - [plumber near me: A Homeowner’s Hiring Checklist](https://local-business-guides.github.io/plumber-in-dc-washington/plumber-near-me/): Searching for a plumber near me in Washington, District of Columbia? Learn what to ask, what to prepare, and how to explain your repair needs.
 - [plumber near me near me: Plan Your Service Visit](https://local-business-guides.github.io/plumber-in-dc-washington/plumber-near-me-near-me/): Use this plumber near me near me guide in Washington, District of Columbia, to compare service details and prepare for a plumbing appointment.
 - [plumber supplier near me: A Homeowner’s Buying Guide](https://local-business-guides.github.io/plumber-in-dc-washington/plumber-supplier-near-me/): Searching plumber supplier near me? Learn what to ask before buying a water pump or plumbing component in Washington, District of Columbia.
 
 ## Newsroom
+- [Plumber In DC Guide Helps Washington Readers Make Sense of Local Plumbing Searches](https://local-business-guides.github.io/plumber-in-dc-washington/news/2026-12-11-plumber-in-dc-guide-helps-washington-readers-make/): Plumber In DC has released a near me plumber guide with a YouTube video, podcast episode, SoundCloud audio version and website article. (2026-12-11)
 - [Plumber In DC's New Materials Explain Its Family Owned Approach to Plumbing](https://local-business-guides.github.io/plumber-in-dc-washington/news/2026-12-08-plumber-in-dc-s-new-materials-explain-its-family/): Plumber In DC has released a service guide, website article, YouTube video, podcast episode and SoundCloud audio for Washington readers. (2026-12-08)
 - [Washington Residents Can Review Plumber In DC Guide in Five Formats](https://local-business-guides.github.io/plumber-in-dc-washington/news/2026-12-05-washington-residents-can-review-plumber-in-dc/): Plumber In DC has released a guide about near me plumber searches, with related content on YouTube, in a podcast, on SoundCloud and on its website. (2026-12-05)
 - [Washington Customers Can Learn How Plumber In DC Approaches Service and Care](https://local-business-guides.github.io/plumber-in-dc-washington/news/2026-12-01-washington-customers-can-learn-how-plumber-in-dc/): Plumber In DC has released a service guide with video, podcast, audio and website formats for Washington readers. (2026-12-01)
@@ -54,4 +55,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/plumber-in-dc-washington/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/plumber-in-dc-washington/news/rss.xml)
-- [Main resource site](https://plumber-in-dc-washington.localwebsites.chatgpt.site/news/2026-12-05-washington-residents-have-a-new-plumber-in-dc-guide-on-local)
+- [Main resource site](https://plumber-in-dc-washington.localwebsites.chatgpt.site/news/2026-12-08-new-plumber-in-dc-guide-helps-washington-customers)
